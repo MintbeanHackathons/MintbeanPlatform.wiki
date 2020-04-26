@@ -1,0 +1,1 @@
+Welcome to the Mintbean Platform wiki! This Wiki is intended to house technical documentation for the Platform.
